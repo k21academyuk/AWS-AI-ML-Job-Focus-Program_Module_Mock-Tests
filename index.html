@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS AI/ML Practice Test Hub · K21 Academy</title>
+<meta name="description" content="Free practice tests for the AWS AI/ML Job Focus Program with 4 Certifications. 17 modules, 425+ questions, full explanations.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#F7F8FA;--surface:#FFFFFF;--border:#E8EAEE;
+  --t1:#111827;--t2:#4B5563;--t3:#9CA3AF;
+  --green:#8DC63F;--green-mid:#79B030;--green-bg:#F1F8E8;--green-border:#C8E89A;--green-dark:#3D6B15;
+  --navy:#1A1248;--navy-mid:#2E2080;--navy-light:#EEF0F9;
+}
+body{font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--t1);min-height:100vh;}
+
+/* ── HEADER ── */
+.site-header{background:var(--navy);padding:0 40px;height:64px;display:flex;align-items:center;justify-content:space-between;}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.brand-mark{width:38px;height:38px;background:var(--green);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff;letter-spacing:-.02em;flex-shrink:0;}
+.brand-text{font-size:15px;font-weight:700;color:#fff;}.brand-text b{color:var(--green);}
+.header-badge{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;background:rgba(255,255,255,.12);color:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.18);border-radius:100px;padding:5px 14px;}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,#2B1D6E 60%,#1A1248 100%);padding:72px 40px 80px;text-align:center;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(141,198,63,.12) 0%,transparent 70%);}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(141,198,63,.15);border:1px solid rgba(141,198,63,.35);color:var(--green);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:6px 16px;border-radius:100px;margin-bottom:22px;position:relative;}
+.hero-eyebrow .dot{width:5px;height:5px;background:var(--green);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.3;}}
+.hero h1{font-size:clamp(28px,5vw,56px);font-weight:800;color:#fff;line-height:1.08;letter-spacing:-.035em;margin-bottom:18px;position:relative;}
+.hero h1 .accent{color:var(--green);}
+.hero-sub{font-size:clamp(15px,2vw,18px);color:rgba(255,255,255,.65);line-height:1.7;max-width:560px;margin:0 auto 36px;position:relative;}
+.hero-stats{display:flex;align-items:center;justify-content:center;gap:32px;flex-wrap:wrap;position:relative;}
+.hero-stat{text-align:center;}
+.hero-stat-val{font-size:clamp(26px,4vw,40px);font-weight:800;color:#fff;line-height:1;}
+.hero-stat-val span{color:var(--green);}
+.hero-stat-lbl{font-size:12px;font-weight:500;color:rgba(255,255,255,.5);margin-top:4px;}
+.hero-divider{width:1px;height:40px;background:rgba(255,255,255,.15);}
+
+/* ── CONTENT ── */
+.content{max-width:1160px;margin:0 auto;padding:56px 28px 80px;}
+.section-heading{display:flex;align-items:center;gap:12px;margin-bottom:28px;}
+.section-heading h2{font-size:20px;font-weight:800;color:var(--navy);}
+.section-heading .line{flex:1;height:1.5px;background:var(--border);}
+.tag{display:inline-flex;align-items:center;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 10px;border-radius:100px;}
+.tag-green{background:var(--green-bg);color:var(--green-dark);border:1px solid var(--green-border);}
+.tag-navy{background:var(--navy-light);color:var(--navy);border:1px solid #D0D4E8;}
+
+/* ── MODULE GRID ── */
+.module-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;}
+.module-card{background:var(--surface);border:1.5px solid var(--border);border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:14px;text-decoration:none;color:inherit;transition:border-color .2s,box-shadow .2s,transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.04);}
+.module-card:hover{border-color:var(--green);box-shadow:0 6px 24px rgba(141,198,63,.14);transform:translateY(-3px);}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;}
+.module-num{width:36px;height:36px;background:var(--navy);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#fff;flex-shrink:0;}
+.q-badge{display:flex;align-items:center;gap:5px;background:var(--green-bg);border:1.5px solid var(--green-border);border-radius:100px;padding:4px 11px;font-size:11px;font-weight:700;color:var(--green-dark);white-space:nowrap;flex-shrink:0;}
+.card-title{font-size:15px;font-weight:700;color:var(--navy);line-height:1.35;}
+.card-lessons{font-size:12px;color:var(--t3);font-weight:500;}
+.card-topics{display:flex;flex-wrap:wrap;gap:5px;}
+.topic-chip{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--t2);font-weight:500;}
+.card-footer{display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid var(--border);margin-top:auto;}
+.start-btn{display:inline-flex;align-items:center;gap:6px;background:var(--green);color:#fff;font-size:12px;font-weight:700;padding:8px 16px;border-radius:100px;transition:background .15s;}
+.module-card:hover .start-btn{background:var(--green-mid);}
+.card-arrow{font-size:13px;color:var(--t3);}
+
+/* ── FOOTER ── */
+.site-footer{background:var(--navy);padding:24px 40px;text-align:center;}
+.site-footer p{font-size:12px;color:rgba(255,255,255,.4);}
+.site-footer a{color:var(--green);text-decoration:none;}
+
+@media(max-width:640px){
+  .site-header{padding:0 20px;}.hero{padding:52px 20px 60px;}.hero-divider{display:none;}
+  .content{padding:36px 18px 60px;}.cta-banner{padding:28px 24px;}.site-footer{padding:20px;}
+  .module-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <a class="brand" href="#">
+    <div class="brand-mark">K21</div>
+    <div class="brand-text">K21 <b>Academy</b></div>
+  </a>
+  <div class="header-badge">AWS AI/ML Job Focus Program</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow"><span class="dot"></span>Free Practice Tests — All 17 Modules</div>
+  <h1>Master AWS AI/ML<br><span class="accent">One Module at a Time</span></h1>
+  <p class="hero-sub">Full-length practice tests for every module in the AWS AI/ML Job Focus Program with 4 Certifications. Shuffled options, instant explanations, per-lesson score breakdowns.</p>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="hero-stat-val"><span>17</span></div><div class="hero-stat-lbl">Modules</div></div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat"><div class="hero-stat-val"><span>425</span>+</div><div class="hero-stat-lbl">Questions</div></div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat"><div class="hero-stat-val"><span>4</span></div><div class="hero-stat-lbl">Certifications</div></div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat"><div class="hero-stat-val"><span>∞</span></div><div class="hero-stat-lbl">Free Retakes</div></div>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<main class="content">
+
+  <div class="section-heading">
+    <h2>All Practice Tests</h2>
+    <div class="line"></div>
+    <span class="tag tag-navy">AIF-C01 · MLA-C01 · AIP-C01 · SAA-C03</span>
+  </div>
+
+  <div class="module-grid">
+
+    <!-- M1 -->
+    <a class="module-card" href="M1_Practice_Test.html">
+      <div class="card-top">
+        <div class="module-num">M1</div>
+        <div class="q-badge">📝 25 Qs</div>
+      </div>
+      <div>
+        <div class="card-title">AI/ML &amp; GenAI for Beginners</div>
+        <div class="card-lessons">9 lessons</div>
+      </div>
+      <div class="card-topics">
+        <span class="topic-chip">ML fundamentals</span>
+        <span class="topic-chip">Neural networks</span>
+        <span class="topic-chip">GenAI basics</span>
+      </div>
+      <div class="card-footer">
+        <div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        <span class="card-arrow">→</span>
+      </div>
+    </a>
+
+    <!-- M2 -->
+    <a class="module-card" href="M2_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M2</div><div class="q-badge">📝 25 Qs</div></div>
+      <div><div class="card-title">Generative AI Foundations &amp; AWS Ecosystem</div><div class="card-lessons">8 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Foundation models</span><span class="topic-chip">Amazon Bedrock</span><span class="topic-chip">Transformers</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M3 -->
+    <a class="module-card" href="M3_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M3</div><div class="q-badge">📝 25 Qs</div></div>
+      <div><div class="card-title">Accessing Bedrock FMs Using API</div><div class="card-lessons">6 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Bedrock API</span><span class="topic-chip">InvokeModel</span><span class="topic-chip">Converse API</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M4 -->
+    <a class="module-card" href="M4_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M4</div><div class="q-badge">📝 20 Qs</div></div>
+      <div><div class="card-title">Prompt Engineering Fundamentals</div><div class="card-lessons">2 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Zero/few-shot</span><span class="topic-chip">Chain-of-thought</span><span class="topic-chip">Prompt patterns</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M5 -->
+    <a class="module-card" href="M5_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M5</div><div class="q-badge">📝 25 Qs</div></div>
+      <div><div class="card-title">Retrieval Augmented Generation (RAG)</div><div class="card-lessons">5 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Vector stores</span><span class="topic-chip">Knowledge Bases</span><span class="topic-chip">Embeddings</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M6 -->
+    <a class="module-card" href="M6_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M6</div><div class="q-badge">📝 20 Qs</div></div>
+      <div><div class="card-title">Agentic AI &amp; Workflow Orchestration</div><div class="card-lessons">4 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Bedrock Agents</span><span class="topic-chip">MCP</span><span class="topic-chip">Strands SDK</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M7 -->
+    <a class="module-card" href="M7_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M7</div><div class="q-badge">📝 20 Qs</div></div>
+      <div><div class="card-title">Data Validation, Processing &amp; Enhancement</div><div class="card-lessons">4 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Glue Data Quality</span><span class="topic-chip">Data Wrangler</span><span class="topic-chip">Preprocessing</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M8 -->
+    <a class="module-card" href="M8_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M8</div><div class="q-badge">📝 20 Qs</div></div>
+      <div><div class="card-title">Foundation Model Customization &amp; Deployment</div><div class="card-lessons">3 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Fine-tuning</span><span class="topic-chip">LoRA / QLoRA</span><span class="topic-chip">SageMaker endpoints</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M9 -->
+    <a class="module-card" href="M9_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M9</div><div class="q-badge">📝 25 Qs</div></div>
+      <div><div class="card-title">GenAI Security, Governance &amp; Responsible AI</div><div class="card-lessons">5 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Guardrails</span><span class="topic-chip">Clarify bias</span><span class="topic-chip">IAM / KMS</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M10 -->
+    <a class="module-card" href="M10_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M10</div><div class="q-badge">📝 40 Qs</div></div>
+      <div><div class="card-title">AWS AI &amp; ML Services</div><div class="card-lessons">12 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Comprehend</span><span class="topic-chip">Rekognition</span><span class="topic-chip">Kendra</span><span class="topic-chip">Personalize</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M11 -->
+    <a class="module-card" href="M11_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M11</div><div class="q-badge">📝 25 Qs</div></div>
+      <div><div class="card-title">Data Ingestion</div><div class="card-lessons">6 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">S3 storage classes</span><span class="topic-chip">Versioning</span><span class="topic-chip">Replication</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M12 -->
+    <a class="module-card" href="M12_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M12</div><div class="q-badge">📝 20 Qs</div></div>
+      <div><div class="card-title">Data Integrity, Transformation &amp; Feature Engineering</div><div class="card-lessons">4 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Glue ETL</span><span class="topic-chip">Feature Store</span><span class="topic-chip">Parquet</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M13 -->
+    <a class="module-card" href="M13_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M13</div><div class="q-badge">📝 30 Qs</div></div>
+      <div><div class="card-title">Exploratory Data Analysis</div><div class="card-lessons">7 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">QuickSight</span><span class="topic-chip">Spark on EMR</span><span class="topic-chip">Feature selection</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M14 -->
+    <a class="module-card" href="M14_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M14</div><div class="q-badge">📝 25 Qs</div></div>
+      <div><div class="card-title">Model Training &amp; Tuning</div><div class="card-lessons">5 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Distributed training</span><span class="topic-chip">HPO / AMT</span><span class="topic-chip">Regularization</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M15 -->
+    <a class="module-card" href="M15_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M15</div><div class="q-badge">📝 20 Qs</div></div>
+      <div><div class="card-title">Model Deployment &amp; Monitoring with SageMaker</div><div class="card-lessons">3 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Studio &amp; MLflow</span><span class="topic-chip">Endpoints</span><span class="topic-chip">Model Monitor</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M16 -->
+    <a class="module-card" href="M16_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M16</div><div class="q-badge">📝 20 Qs</div></div>
+      <div><div class="card-title">MLOps on AWS</div><div class="card-lessons">3 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Docker &amp; ECR</span><span class="topic-chip">Amazon EKS</span><span class="topic-chip">CloudFormation</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+    <!-- M17 -->
+    <a class="module-card" href="M17_Practice_Test.html">
+      <div class="card-top"><div class="module-num">M17</div><div class="q-badge">📝 40 Qs</div></div>
+      <div><div class="card-title">Security, Compliance &amp; Governance for AI</div><div class="card-lessons">12 lessons</div></div>
+      <div class="card-topics"><span class="topic-chip">Responsible AI</span><span class="topic-chip">EU AI Act</span><span class="topic-chip">GDPR / HIPAA</span><span class="topic-chip">AWS Artifact</span></div>
+      <div class="card-footer"><div class="start-btn">Start Test <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><span class="card-arrow">→</span></div>
+    </a>
+
+  </div><!-- /.module-grid -->
+
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <p>© 2025 <a href="https://k21academy.com" target="_blank" rel="noopener">K21 Academy</a> · AWS AI/ML Job Focus Program Practice Tests · Free for enrolled learners</p>
+</footer>
+
+</body>
+</html>
